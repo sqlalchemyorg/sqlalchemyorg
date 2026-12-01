@@ -91,13 +91,28 @@ will open issues to be fixed as needed.
 <h2>Reporting Security Issues</h2>
 
 
-<p>SQLAlchemy participates in the <a href="https://tidelift.com/security">Tidelift</a>
-security infrastructure for reporting potential vulnerabilities reponsibly.
-Please follow the guidelines at <a href="https://tidelift.com/security">Tidelift security</a>
-in order to report a security issue.   Security-related issues in SQLAlchemy
-are <i>extremely</i> rare, and there have only been three CVEs reported in a fourteen year
-period.  Nevertheless, we would ask that you <strong>please do not file CVEs without
-emailing us first</strong>, so that proper disclosure steps may be taken.
+<p>Please report suspected vulnerabilities in SQLAlchemy and its related projects
+privately, using GitHub's private vulnerability reporting:</p>
+
+<ul>
+    <li><a href="https://github.com/sqlalchemy/sqlalchemy/security/advisories/new">Report a vulnerability in SQLAlchemy</a></li>
+    <li><a href="https://github.com/sqlalchemy/alembic/security/advisories/new">Report a vulnerability in Alembic</a></li>
+    <li><a href="https://github.com/sqlalchemy/mako/security/advisories/new">Report a vulnerability in Mako</a></li>
+    <li><a href="https://github.com/sqlalchemy/dogpile.cache/security/advisories/new">Report a vulnerability in dogpile.cache</a></li>
+</ul>
+
+<p>Please do not report security issues in public issues, discussions or pull
+requests.</p>
+
+<p>Reports should include a runnable proof of concept against a current release
+and describe a realistic scenario in which the issue can be exploited.  A human
+should have verified the report before it is submitted; unverified output from
+scanners or LLMs will be closed.  See also our
+<a href="https://github.com/sqlalchemy/sqlalchemy/blob/main/.github/CONTRIBUTING.md#note-on-use-of-ai-agents-and-bots">note on use of AI, agents and bots</a>.</p>
+
+<p>Please do not request a CVE separately.  If the report is confirmed, the
+maintainers will request one through the GitHub advisory and coordinate
+disclosure with the reporter.</p>
 
 <a name="assistance"></a>
 <h2>User Assistance</h2>
